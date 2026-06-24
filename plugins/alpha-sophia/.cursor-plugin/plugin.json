@@ -1,0 +1,12 @@
+{
+  "name": "alpha-sophia",
+  "description": "Alpha Sophia healthcare provider intelligence for Cursor. Bundles the Alpha Sophia MCP server (providers, sites of care, clinical trials, investigators, publications, and authors) together with the playbook Skill, so the agent resolves entities and builds filters like the in-app assistant.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Alpha Sophia",
+    "email": "support@alphasophia.com"
+  },
+  "homepage": "https://www.alphasophia.com",
+  "repository": "https://github.com/alphasophia/cursor-plugins",
+  "license": "LicenseRef-Proprietary"
+}
